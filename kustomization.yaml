@@ -1,0 +1,10 @@
+# Apply from the root directory: kubectl apply -k .
+# Order: catalog (DB + API), order (DB + API + calls catalog), then Ingress.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - catalog-service-repo/k8s/deployment.yaml
+  - catalog-service-repo/k8s/service.yaml
+  - order-service-repo/k8s/deployment.yaml
+  - order-service-repo/k8s/service.yaml
+  - k8s/ingress.yaml
