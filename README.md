@@ -11,3 +11,6 @@ Single **git repository** for the coursework workspace. Microservice-style **cat
 
 
 Clone or copy this repo once; develop each service from its folder using the README there.
+
+
+![alt text](image.png)
